@@ -27,7 +27,7 @@ Data was aggregated by location, with multiple different avenues to this done. L
 ## Findings
 The resulting aggregations were plotted both on a real map and using bar plots. The bar plots depict each city, and depict property taxes paid by each city, the average property tax paid per acre, the average property tax paid per property, and the average property tax paid per property excluding exceptions.
 
-![image](/FairfaxCountyPropertyTaxes/images/totalTaxPaidByCity.png)
+![image](images/totalTaxPaidByCity.png)
 
 ![image](/FairfaxCountyPropertyTaxes/images/totalTaxPaidByCityPerAcre.png)
 
